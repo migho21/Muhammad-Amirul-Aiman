@@ -1,0 +1,11 @@
+{
+    "name": "pc/eclinic",
+    "autoload": {
+        "psr-4": {
+            "Pc\\Eclinic\\": "src/"
+        }
+    },
+    "require": {
+        "setasign/fpdf": "^1.8"
+    }
+}
